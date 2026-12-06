@@ -1,7 +1,7 @@
 T-01 PASS | Click en and inspect html lang, title, selected state and cards | actual: True
 T-02 PASS | Click kk and inspect html lang, title, selected state and cards | actual: True
 T-03 PASS | Click ru and inspect html lang, title, selected state and cards | actual: True
-T-04 PASS | Inspect education and subjects | actual: True
+T-04 PASS | Inspect education, experience and subjects | actual: True
 T-05 PASS | Click activities and inspect cards | actual: True
 T-06 PASS | Inspect project source href | actual: True
 T-07 PASS | Inspect contact and privacy | actual: True

@@ -1,7 +1,7 @@
 # Design
 
 ## Sitemap and wireframes
-One-page portfolio with eight landmark sections and anchored navigation. See diagrams/sitemap.mmd, wireframe-desktop.svg and wireframe-mobile.svg.
+One-page portfolio with eight required content sections plus a dedicated professional experience section and anchored navigation. See diagrams/sitemap.mmd, wireframe-desktop.svg and wireframe-mobile.svg.
 
 ## UML diagrams
 Use-case model in diagrams/use-case.puml and component model in diagrams/components.mmd.
@@ -18,7 +18,7 @@ No personal visitor data, cookies, database or remote requests from the applicat
 ## Design decisions and trade-offs
 1. Static HTML/CSS/JS instead of a framework: no dependency install or build and straightforward InfinityFree deployment; requires manual discipline for shared components and tests.
 2. Single-page anchored navigation instead of separate translated pages: users keep their location during language change; less granular search indexing and no separate page URLs.
-3. No login or contact form: smaller attack surface, no visitor data collection; GitHub is the professional contact route instead of an on-site messaging system.
+3. No login or contact form: smaller attack surface, no visitor data collection; GitHub and a mailto link to the approved public email are professional contact routes instead of an on-site messaging system.
 
 ## Reused components
 None. Browser APIs, CSS and system fonts only; see LICENSES.md.

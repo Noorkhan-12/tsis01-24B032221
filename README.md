@@ -1,7 +1,7 @@
 # TSIS #01 — Personal portfolio
 Noor Mohammad Shirzad | KBTU Information Systems | course metadata: 24B032221, Thu, 14 - 17 (verify group).
 
-A responsive EN / KK / RU static portfolio. No authentication, server-side data collection or dependencies. Local release candidate; production URL pending. Vibe-coding assistant: ChatGPT (GPT-6.2). No Bolt or other AI platform used for this portfolio.
+A responsive EN / KK / RU static portfolio featuring student-confirmed professional interpreting experience and approved email contact. No authentication, server-side data collection or dependencies. Local release candidate; production URL pending. Vibe-coding assistant: ChatGPT (GPT-6.2). No Bolt or other AI platform used for this portfolio.
 
 ## Run
 Open src/index.html in a normal browser, or `python -m http.server 8000 --directory src` and visit the local development server. Deploy the four files in src directly to InfinityFree htdocs. For local tests: `pip install playwright`, `playwright install chromium`, then `python tools/test_site.py`. The included harness uses a real Chromium DOM with an inline source snapshot and simulated storage. It does not verify a deployed URL.

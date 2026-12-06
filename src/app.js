@@ -1,7 +1,7 @@
 'use strict';
 const LANG_KEY='portfolio-language';
 const supported=['en','kk','ru'];
-const groups=['educationCards','subjectCards','projectCards','activityCards'];
+const groups=['experienceCards','educationCards','subjectCards','projectCards','activityCards'];
 function makeTile([kicker,title,body]) {
   const article=document.createElement('article');article.className='tile';
   const k=document.createElement('p');k.className='kicker';k.textContent=kicker;
