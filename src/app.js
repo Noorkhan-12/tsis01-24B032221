@@ -24,3 +24,13 @@ function setLanguage(lang) {
 document.querySelectorAll('[data-testid^="lang-"]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.testid.slice(5))));
 let initial='en';try{initial=localStorage.getItem(LANG_KEY)||'en'}catch(e){/* Use default. */}
 setLanguage(initial);
+
+const privacyDialog=document.getElementById('privacy-dialog');
+const privacyLink=document.getElementById('privacy-link');
+privacyLink.addEventListener('click',event=>{
+  if(typeof privacyDialog.showModal==='function'){
+    event.preventDefault();privacyDialog.showModal();
+  }
+});
+document.getElementById('privacy-close').addEventListener('click',()=>privacyDialog.close());
+privacyDialog.addEventListener('close',()=>privacyLink.focus({preventScroll:true}));

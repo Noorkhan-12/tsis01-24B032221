@@ -16,3 +16,5 @@ T-14,,metadata,Inspect UTF-8 and viewport metadata,UTF-8 and viewport declared; 
 T-15,,error handling,"Block localStorage, then switch language",Switch succeeds without storage,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
 T-16,,responsive,1440px desktop,No horizontal overflow,True,PASS,2026-12-06,docs/evidence/desktop-en.png,
 T-17,,translation,Inspect populated data-copy values,All translated DOM values nonempty,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-18,AC-05,privacy,Open and dismiss footer privacy dialog in three languages on desktop and mobile,Dialog displays translated notice; close/Escape restore focus,True,PASS,2026-12-06,docs/evidence/privacy-mobile.png,
+T-19,,visual,Inspect hero monogram,NS remains and no decorative number is present,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,

@@ -10,7 +10,7 @@ Use-case model in diagrams/use-case.puml and component model in diagrams/compone
 Static HTML shell + CSS + separate JavaScript translation dictionary + presentation controller. No server-side application or external package. InfinityFree only serves static files. The page uses a semantic header, nav, main, sections and footer; eight data-section markers are stable across languages.
 
 ## Navigation and language switching
-Anchors point to stable section IDs. Three visible language buttons are available even on small screens. Selecting a language updates labels, cards, title, description, document language and selected-button state without replacing the route. A browser preference is stored locally when available; storage errors must not prevent switching.
+Anchors point to stable section IDs. The footer Privacy link opens a native modal dialog with the same localized notice, keyboard dismissal and focus restoration; the inline privacy section remains the anchor fallback. The hero monogram has no decorative numeric label. Three visible language buttons are available even on small screens. Selecting a language updates labels, cards, title, description, document language and selected-button state without replacing the route. A browser preference is stored locally when available; storage errors must not prevent switching.
 
 ## Storage
 No personal visitor data, cookies, database or remote requests from the application. Optional localStorage contains only the language code.

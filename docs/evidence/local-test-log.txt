@@ -15,4 +15,6 @@ T-14 PASS | Inspect UTF-8 and viewport metadata | actual: True
 T-15 PASS | Block localStorage, then switch language | actual: True
 T-16 PASS | 1440px desktop | actual: True
 T-17 PASS | Inspect populated data-copy values | actual: True
+T-18 PASS | Open and dismiss footer privacy dialog in three languages on desktop and mobile | actual: True
+T-19 PASS | Inspect hero monogram | actual: True
 Environment: in-memory source snapshot, Chromium via Playwright; simulated storage; local URL navigation blocked. External URLs not fetched; no hosting or human testing claimed.

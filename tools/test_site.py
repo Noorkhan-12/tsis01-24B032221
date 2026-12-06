@@ -56,6 +56,21 @@ with sync_playwright() as p:
    if not page.evaluate("""() => {return [...document.querySelectorAll('[data-copy]')].every(e=>e.textContent.trim() && e.textContent!=='undefined');}"""): return False
   return True
  record('T-17','','translation','Inspect populated data-copy values','All translated DOM values nonempty',copycheck)
+ def privacy_dialog():
+  for width in [1440,375]:
+   page.set_viewport_size({'width':width,'height':900 if width==1440 else 812})
+   for code in ['en','kk','ru']:
+    lang(code);page.locator('#privacy-link').click();d=page.locator('#privacy-dialog')
+    if not d.is_visible() or d.locator('p').inner_text()!=page.locator('#privacy p').inner_text():return False
+    if d.locator('button').inner_text()!={'en':'Close','kk':'Жабу','ru':'Закрыть'}[code]:return False
+    if not page.evaluate('document.querySelector("#privacy-dialog").scrollWidth <= document.querySelector("#privacy-dialog").clientWidth'):return False
+    if code=='en' and width==375:page.screenshot(path=str(E/'privacy-mobile.png'))
+    if code=='en':page.keyboard.press('Escape')
+    else:d.locator('button').click()
+    if d.is_visible() or page.locator(':focus').get_attribute('id')!='privacy-link':return False
+  return True
+ record('T-18','AC-05','privacy','Open and dismiss footer privacy dialog in three languages on desktop and mobile','Dialog displays translated notice; close/Escape restore focus',privacy_dialog,'docs/evidence/privacy-mobile.png')
+ record('T-19','','visual','Inspect hero monogram','NS remains and no decorative number is present',lambda:page.locator('.monogram').inner_text()=='NS' and page.locator('.art-index').count()==0 and '01 — 09' not in page.locator('.hero-art').inner_text())
  browser.close()
 
 with (ROOT/'docs/tests.csv').open('w',newline='',encoding='utf-8') as f:
