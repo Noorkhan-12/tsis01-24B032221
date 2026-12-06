@@ -1,1 +1,32 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Switch between KK, RU and EN from the page.",high,1
+FR-02,FR,,Display introduction and education.,high,1
+FR-03,FR,,Display selected subjects and skills.,high,1
+FR-04,FR,,Display activities and achievements.,high,1
+FR-05,FR,,Display projects and safe evidence links.,high,1
+FR-06,FR,,Display future plans.,high,1
+FR-07,FR,,Display professional contact and privacy notice.,high,1
+FR-08,FR,,Navigate to each content section.,high,1
+FR-09,FR,,Persist language preference when storage is available.,medium,2
+NFR-01,NFR,,Responsive at 375px with no horizontal scrolling.,high,1
+NFR-02,NFR,,Readable consistent visual hierarchy and navigation.,high,1
+NFR-03,NFR,,"Keyboard accessible controls, focus and semantic landmarks.",high,1
+NFR-04,NFR,,Privacy: no private details or tracking.,high,1
+NFR-05,NFR,,"Security: no secrets, no insecure assets or dynamic HTML injection.",high,1
+NFR-06,NFR,,"Performance: lightweight local assets, no framework requests.",high,1
+NFR-07,NFR,,"Maintainability: separate content, styling and logic.",high,1
+NFR-08,NFR,,Dependability: tolerate inaccessible storage; deploy via HTTPS.,medium,2
+US-01,US,FR-01,As a visitor I want to switch language to read the portfolio.,high,1
+AC-01,AC,US-01,"Given the home page, When I select each language, Then the content, title and html lang match it.",high,1
+US-02,US,FR-02,As a recruiter I want to understand education and learning.,high,1
+AC-02,AC,US-02,"Given the portfolio, When I navigate to education and subjects, Then both sections show meaningful content.",high,1
+US-03,US,FR-04,As a peer I want to see achievements and activities.,high,1
+AC-03,AC,US-03,"Given the navigation, When I select activities, Then the section shows real activities.",high,1
+US-04,US,FR-05,As a collaborator I want to see projects.,high,1
+AC-04,AC,US-04,"Given the projects section, When I inspect its evidence link, Then it points to the intended public HTTPS repository.",high,1
+US-05,US,FR-07,As a visitor I want a privacy-respecting contact path.,high,1
+AC-05,AC,US-05,"Given contact and privacy, When I read them, Then a professional HTTPS link and privacy notice are available.",high,1
+US-06,US,NFR-01,As a mobile visitor I want a readable site.,high,1
+AC-06,AC,US-06,"Given a 375px viewport, When I open the site and change language, Then no horizontal scrolling occurs.",high,1
+US-07,US,FR-09,As a returning visitor I want my language remembered.,high,2
+AC-07,AC,US-07,"Given an available browser store, When I select RU and reload, Then RU remains selected.",high,2

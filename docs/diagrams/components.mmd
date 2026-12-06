@@ -1,0 +1,11 @@
+flowchart LR
+  V[Visitor browser] --> H[HTML shell and landmarks]
+  H --> CSS[CSS responsive layout]
+  H --> JS[Language / UI controller]
+  JS --> D[Translation dictionary]
+  JS --> S[(Language preference only)]
+  H --> G[Public GitHub links]
+  IF[InfinityFree static hosting] --> H
+  IF --> CSS
+  IF --> JS
+  IF --> D

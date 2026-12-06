@@ -1,0 +1,18 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle Portfolio {
+  usecase "Read introduction and education" as A
+  usecase "Browse learning and activities" as B
+  usecase "View project evidence" as C
+  usecase "Switch language" as D
+  usecase "Read plans and privacy" as E
+  usecase "Open professional contact" as F
+}
+Visitor --> A
+Visitor --> B
+Visitor --> C
+Visitor --> D
+Visitor --> E
+Visitor --> F
+@enduml
