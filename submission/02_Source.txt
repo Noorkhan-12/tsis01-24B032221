@@ -1,2 +1,3 @@
-Repository: PENDING — intended https://github.com/Noorkhan-12/tsis01-24B032221 (not created/verified)
-Vibe platform: ChatGPT (GPT-6.2), current conversation; share link not created. No Bolt project.
+Repository: https://github.com/Noorkhan-12/tsis01-24B032221
+Vibe platform: ChatGPT (GPT-6.2). No Bolt or other project platform used.
+Vibe project URL: not available; no public conversation link supplied. See ai/ and 03_AI_Evidence.pdf for conversation evidence.

@@ -12,7 +12,7 @@ All eight required sections and the additional professional experience section u
 | Activities | Student's mathematics and Owlypia achievements, hiking and fitness interests | Public, student to approve |
 | Projects | Student's Smart Campus public repository and Food Delivery team contribution (UI/UX testing) | Public |
 | Plans | Student's stated interest in entrepreneurship, technology and AI | Public |
-| Contact | Public GitHub profile Noorkhan-12 and explicitly approved email noorshirzad2020@gmail.com | Public, student approved email and GitHub; verify link reachability before launch |
+| Contact | Public GitHub profile Noorkhan-12 and explicitly approved email noorshirzad2020@gmail.com | Public, student approved email and GitHub; student confirmed link checks after launch |
 | Privacy | Original site notice; no form or tracking | Public |
 
 No photographs, external icons, certificates or third-party assets are included. The initials monogram and CSS shapes are original. No student ID on the website itself, phone number, address, grades, private photographs, credentials or documents. The course-required student ID is limited to repository submission metadata. No other person's personal information is included.

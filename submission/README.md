@@ -1,1 +1,1 @@
-These are release-candidate deliverables. The PDFs and PPTX must be updated after real manual/hosted checks and actual AI transcripts are collected. Do not submit this candidate as a completed launch. Keep the five prescribed filenames.
+These five deliverables reflect the source documentation and student-reported launch evidence. Tag the final committed version v1.0 and submit its full SHA in Microsoft Forms. Teacher approvals and separate agent review are not claimed.

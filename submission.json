@@ -2,8 +2,8 @@
   "student_id": "24B032221",
   "full_name": "Shirzad Noor Mohammad",
   "group": "Thu, 14 - 17",
-  "site_url": "",
-  "repo_url": "",
+  "site_url": "https://noorshirzad.infinityfree.me",
+  "repo_url": "https://github.com/Noorkhan-12/tsis01-24B032221",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT (GPT-6.2)",
   "vibe_project_url": "",
@@ -14,8 +14,9 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Local release candidate; InfinityFree deployment and public GitHub repository pending.",
-    "Local browser tests use an in-memory source snapshot and simulated storage.",
-    "Independent manual testing, translation review, teacher checkpoints and six complete AI exchanges pending."
+    "JavaScript required for complete multilingual content; no login or form by design.",
+    "Local Chromium harness uses an in-memory source snapshot and simulated storage; no cross-browser audit.",
+    "Live checks and independent review are student-reported; mobile screenshot is 440 px DevTools emulation, not a physical device capture; 375 px verified locally only.",
+    "Teacher checkpoint approvals not supplied; independent AI-agent review and separate public ChatGPT project link not available."
   ]
 }

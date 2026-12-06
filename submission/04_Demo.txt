@@ -1,4 +1,4 @@
-URL: PENDING — InfinityFree deployment not performed
-Commit: v1.0 (not yet tagged)
+URL: https://noorshirzad.infinityfree.me
+Commit: v1.0
 Test credentials: not required
-Known limitations: local in-memory Chromium checks only; real hosted verification and independent manual testing pending. JavaScript required for multilingual content.
+Known limitations: JavaScript required for complete multilingual content; no login or form by design.; Local Chromium harness uses an in-memory source snapshot and simulated storage; no cross-browser audit.; Live checks and independent review are student-reported; mobile screenshot is 440 px DevTools emulation, not a physical device capture; 375 px verified locally only.; Teacher checkpoint approvals not supplied; independent AI-agent review and separate public ChatGPT project link not available.
