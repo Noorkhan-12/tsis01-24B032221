@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B032221",
+  "full_name": "Shirzad Noor Mohammad",
+  "group": "Thu, 14 - 17",
+  "site_url": "",
+  "repo_url": "",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT (GPT-6.2)",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,9 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Local release candidate; InfinityFree deployment and public GitHub repository pending.",
+    "Local browser tests use an in-memory source snapshot and simulated storage.",
+    "Independent manual testing, translation review, teacher checkpoints and six complete AI exchanges pending."
+  ]
 }

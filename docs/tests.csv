@@ -1,1 +1,18 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,"Click en and inspect html lang, title, selected state and cards",All markers and localized cards present,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-02,AC-01,language,"Click kk and inspect html lang, title, selected state and cards",All markers and localized cards present,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-03,AC-01,language,"Click ru and inspect html lang, title, selected state and cards",All markers and localized cards present,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-04,AC-02,content,Inspect education and subjects,2 education and 6 subject cards,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-05,AC-03,content,Click activities and inspect cards,Activities anchor and 3 cards,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-06,AC-04,links,Inspect project source href,Expected HTTPS repository URL (syntax only),True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-07,AC-05,privacy,Inspect contact and privacy,HTTPS GitHub profile and nonempty privacy notice,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-08,AC-06,responsive,375px in all languages,No horizontal overflow,True,PASS,2026-12-06,docs/evidence/mobile-kk.png,
+T-09,AC-07,storage,Select RU; inspect simulated storage and selected state,RU is saved and selected,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-10,,navigation,Inspect all local anchor targets and section coverage,Every section directly reachable and all targets valid,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,"Added direct anchors to subjects, plans and privacy."
+T-11,,accessibility,Fresh browser page and press Tab,Skip link gets keyboard focus; main exists,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,Use a fresh page instead of previously focused document.
+T-12,,security,Inspect all asset and external URL attributes,No insecure external resources; no forms or inputs,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-13,,reliability,Inspect browser error and request-failure logs,No errors or failed local requests,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-14,,metadata,Inspect UTF-8 and viewport metadata,UTF-8 and viewport declared; images have alt,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-15,,error handling,"Block localStorage, then switch language",Switch succeeds without storage,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,
+T-16,,responsive,1440px desktop,No horizontal overflow,True,PASS,2026-12-06,docs/evidence/desktop-en.png,
+T-17,,translation,Inspect populated data-copy values,All translated DOM values nonempty,True,PASS,2026-12-06,docs/evidence/local-test-log.txt,

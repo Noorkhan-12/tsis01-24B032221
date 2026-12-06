@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: PENDING — InfinityFree deployment not performed
+Commit: v1.0 (not yet tagged)
+Test credentials: not required
+Known limitations: local in-memory Chromium checks only; real hosted verification and independent manual testing pending. JavaScript required for multilingual content.

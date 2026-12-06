@@ -1,0 +1,18 @@
+T-01 PASS | Click en and inspect html lang, title, selected state and cards | actual: True
+T-02 PASS | Click kk and inspect html lang, title, selected state and cards | actual: True
+T-03 PASS | Click ru and inspect html lang, title, selected state and cards | actual: True
+T-04 PASS | Inspect education and subjects | actual: True
+T-05 PASS | Click activities and inspect cards | actual: True
+T-06 PASS | Inspect project source href | actual: True
+T-07 PASS | Inspect contact and privacy | actual: True
+T-08 PASS | 375px in all languages | actual: True
+T-09 PASS | Select RU; inspect simulated storage and selected state | actual: True
+T-10 FAIL | Inspect all local anchor targets and section coverage | actual: False
+T-11 FAIL | Reload and press Tab | actual: False
+T-12 PASS | Inspect all asset and external URL attributes | actual: True
+T-13 PASS | Inspect browser error and request-failure logs | actual: True
+T-14 PASS | Inspect UTF-8 and viewport metadata | actual: True
+T-15 PASS | Block localStorage, then switch language | actual: True
+T-16 PASS | 1440px desktop | actual: True
+T-17 PASS | Compare translation keys and all data-copy values | actual: True
+Environment: in-memory source snapshot, Chromium via Playwright; simulated storage; local URL navigation blocked. External URLs not fetched; no hosting or human testing claimed.

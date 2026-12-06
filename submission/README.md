@@ -1,1 +1,1 @@
-Add here: 01_Report.pdf, 03_AI_Evidence.pdf, 05_presentation.pptx
+These are release-candidate deliverables. The PDFs and PPTX must be updated after real manual/hosted checks and actual AI transcripts are collected. Do not submit this candidate as a completed launch. Keep the five prescribed filenames.
