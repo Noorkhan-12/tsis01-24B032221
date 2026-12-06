@@ -7,7 +7,7 @@ All eight required sections and the additional professional experience section u
 |---|---|---|
 | Intro | Student's earlier profile statements; drafted wording | Public, student to approve |
 | Professional experience | Student-confirmed certification, four years of interpreting experience, English, Dari, Pashto and Farsi; OPI and VRI from prior student statements | Public, student confirmed role, duration and languages |
-| Education | KBTU Information Systems and Afghan-Turk Maarif Schools Ariana Boys High School; student statements | Public, student to approve |
+| Education | KBTU Information Systems (third year, student-confirmed) and Afghan-Turk Maarif Schools Ariana Boys High School; student statements | Public, student to approve |
 | Subjects | Student's coursework descriptions, selected learning areas (not a transcript) | Public |
 | Activities | Student's mathematics and Owlypia achievements, hiking and fitness interests | Public, student to approve |
 | Projects | Student's Smart Campus public repository and Food Delivery team contribution (UI/UX testing) | Public |

@@ -71,6 +71,12 @@ with sync_playwright() as p:
   return True
  record('T-18','AC-05','privacy','Open and dismiss footer privacy dialog in three languages on desktop and mobile','Dialog displays translated notice; close/Escape restore focus',privacy_dialog,'docs/evidence/privacy-mobile.png')
  record('T-19','','visual','Inspect hero monogram','NS remains and no decorative number is present',lambda:page.locator('.monogram').inner_text()=='NS' and page.locator('.art-index').count()==0 and '01 — 09' not in page.locator('.hero-art').inner_text())
+ def academic_year():
+  for code,phrase in [('en','third-year'),('kk','үшінші курсында'),('ru','третьем курсе')]:
+   lang(code)
+   if phrase not in page.locator('[data-copy="intro"]').inner_text() or phrase.lower() not in page.locator('#educationCards .tile').first.inner_text().lower():return False
+  return True
+ record('T-20','AC-02','content','Check student-confirmed academic year in introduction and education card in all three languages','Third year is displayed in both sections for EN, KK and RU',academic_year)
  browser.close()
 
 with (ROOT/'docs/tests.csv').open('w',newline='',encoding='utf-8') as f:
